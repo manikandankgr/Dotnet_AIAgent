@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "jdpYQnrQ0byK99SxeiIjVxb9LjkNv1cR6pWjhrPgJy33Ib0vuUQcS+nRBzN1YF6TB9igDIQGje7pwu6ZPaLpZw==",
+  "success": true,
+  "projectFilePath": "/Users/mani/my-app/DotNet_AIAPICall/DotNet_AIAPICall.csproj",
+  "expectedPackageFiles": [
+    "/Users/mani/.nuget/packages/microsoft.aspnetcore.openapi/10.0.7/microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.bcl.asyncinterfaces/10.0.6/microsoft.bcl.asyncinterfaces.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.bcl.numerics/10.0.6/microsoft.bcl.numerics.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.extensions.ai/10.5.2/microsoft.extensions.ai.10.5.2.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.extensions.ai.abstractions/10.5.2/microsoft.extensions.ai.abstractions.10.5.2.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.extensions.ai.ollama/9.7.0-preview.1.25356.2/microsoft.extensions.ai.ollama.9.7.0-preview.1.25356.2.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.extensions.caching.abstractions/10.0.6/microsoft.extensions.caching.abstractions.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/10.0.6/microsoft.extensions.dependencyinjection.abstractions.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.extensions.logging.abstractions/10.0.6/microsoft.extensions.logging.abstractions.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/microsoft.extensions.primitives/10.0.6/microsoft.extensions.primitives.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.buffers/4.6.1/system.buffers.4.6.1.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.diagnostics.diagnosticsource/10.0.6/system.diagnostics.diagnosticsource.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.io.pipelines/10.0.6/system.io.pipelines.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.memory/4.6.3/system.memory.4.6.3.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.net.http.json/8.0.1/system.net.http.json.8.0.1.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.numerics.tensors/10.0.6/system.numerics.tensors.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.numerics.vectors/4.6.1/system.numerics.vectors.4.6.1.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.runtime.compilerservices.unsafe/6.1.2/system.runtime.compilerservices.unsafe.6.1.2.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.text.encodings.web/10.0.6/system.text.encodings.web.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.text.json/10.0.6/system.text.json.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.threading.channels/10.0.6/system.threading.channels.10.0.6.nupkg.sha512",
+    "/Users/mani/.nuget/packages/system.threading.tasks.extensions/4.6.3/system.threading.tasks.extensions.4.6.3.nupkg.sha512"
+  ],
+  "logs": []
+}
